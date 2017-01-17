@@ -22,3 +22,27 @@
 ```
 convert hoge.png hoge.eps
 ```
+
+## 数式
+
+### 括弧
+こんな感じでleftとright
+```
+\left( \frac{1}{c} \right)
+```
+
+### ラプラス変換
+```
+\mathcal{L}[f]
+\mathcal{L}^{-1} [f] /*逆ラプラス*/
+
+/*L→Fでフーリエ変換*/ 
+```
+
+### 式番号
+
+```
+\begin{eqnarray}
+   hogehoge
+\end{eqnarray}
+```
