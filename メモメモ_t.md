@@ -46,3 +46,15 @@ convert hoge.png hoge.eps
    hogehoge
 \end{eqnarray}
 ```
+
+### ソースコード
+`\usepackage{listings}`いれて
+
+```
+\begin{lstlisting}[basicstyle=\ttfamily\footnotesize, frame=single]
+
+(ここにプログラムソース)
+
+ \end{lstlisting}
+
+```
