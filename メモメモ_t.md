@@ -11,6 +11,7 @@
  \label{label}
 \end{figure}
 
+// [clip,width=7.0cm]
 ```
 
 ### 引用
