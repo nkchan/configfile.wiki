@@ -58,3 +58,6 @@ convert hoge.png hoge.eps
  \end{lstlisting}
 
 ```
+
+### 破線
+`|` を `:`に変更  `\usepackage{arydshln}`
