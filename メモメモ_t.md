@@ -7,8 +7,7 @@
 \begin{figure}[hbtp]
  \centering
  \includegraphics{hoge.eps}
- \caption{fuga}
- \label{label}
+ \caption{fuga \label{label}}
 \end{figure}
 
 // [clip,width=7.0cm]
