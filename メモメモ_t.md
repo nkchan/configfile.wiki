@@ -14,7 +14,7 @@
 ```
 ### 画像の表
 ```
-\begin{table}[htpbt]
+\begin{table}[hbtp]
 \caption{hoge}
 \label{fuga}
 \center
