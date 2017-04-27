@@ -12,6 +12,16 @@
 
 // [clip,width=7.0cm]
 ```
+### 画像の表
+```
+\begin{table}[htpbt]
+\caption{hoge}
+\label{fuga}
+\center
+\includegraphics[width=0.5\linewidth]{fig2.eps}
+\end{table}
+```
+
 
 ### 引用
 ```
