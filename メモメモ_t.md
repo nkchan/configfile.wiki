@@ -19,6 +19,18 @@
 \includegraphics[width=0.5\linewidth]{fig2.eps}
 \end{table}
 ```
+### ソースコードを乗せる
+
+```
+\begin{framed}
+\begin{quote}
+\setlength{\baselineskip}{12pt}
+\begin{verbatim}
+//ここにコード                                                                                                 
+\end{verbatim}
+\end{quote}
+\end{framed}
+```
 
 
 ### 引用
