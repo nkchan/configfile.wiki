@@ -19,6 +19,12 @@
 \includegraphics[width=0.5\linewidth]{fig2.eps}
 \end{table}
 ```
+
+## 画像を並べる
+
+minipage
+
+
 ### ソースコードを乗せる
 
 ```
