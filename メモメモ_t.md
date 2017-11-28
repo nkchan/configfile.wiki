@@ -24,6 +24,23 @@
 
 minipage
 
+```
+\begin{figure}
+\centering
+\begin{minipage}{0.45\columnwidth}
+\centering
+\includegraphics[width=\columnwidth]{img/1-2-1-N=3.png}
+\caption{N=3のヒストグラム}
+\label{fig:hidari}
+\end{minipage}
+\begin{minipage}{0.45\columnwidth}
+\centering
+\includegraphics[width=\columnwidth]{img/1-2-1N=30.png}
+\caption{N=30のヒストグラム}
+\label{fig:migi}
+\end{minipage}
+\end{figure}
+```
 
 ### ソースコードを乗せる
 
