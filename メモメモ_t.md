@@ -55,6 +55,24 @@ minipage
 \end{framed}
 ```
 
+## 行数付きのlistling環境
+
+```
+
+\lstset{
+  breaklines=true,
+  basicstyle={\small},
+  numbers=left,
+  numberstyle=\scriptsize,
+}
+\begin{framed}
+\begin{lstlisting}
+ここに                                                                                        
+\end{lstlisting}
+\end{framed}
+```
+
+
 
 ### 引用
 ```
