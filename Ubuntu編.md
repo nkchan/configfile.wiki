@@ -15,6 +15,17 @@ sudo apt install git vim npm python3-pip awscli
 ## アプリ
 
 - dropbox
+
+### VirtualBox
+
+```
+nkchan@x1-nk:~$ sudo virtualbox 
+Qt WARNING: QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+No protocol specified
+Qt FATAL: QXcbConnection: Could not connect to display :0
+中止
+
+```
 - googledirve
 - GitKraken
 ### .deb
