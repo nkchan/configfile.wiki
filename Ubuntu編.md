@@ -23,3 +23,10 @@ sudo apt install git vim npm python3-pip awscli
 - VSCode
 ### apt
 - VirtualBox
+
+## serverless 開発環境
+
+```
+sudo npm install -g serverless 
+pip3 install boto3
+```
