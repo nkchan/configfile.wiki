@@ -7,11 +7,13 @@ sudo apt isntall gnome-tweak-tool
 - 入力ソースの切り替えをctrl+spaceに変更
 
 ## アプリ
-- VSCode
+
 - dropbox
 - googledirve
 - GitKraken
 ### .deb
 - slack
-- VirtualBox
 - Discord
+- VSCode
+### apt
+- VirtualBox
