@@ -9,7 +9,7 @@ sudo apt isntall gnome-tweak-tool
 ## コマンドライン各種ツール
 
 ```
-sudo apt install git vim npm python3-pip 
+sudo apt install git vim npm python3-pip awscli
 ```
 
 ## アプリ
