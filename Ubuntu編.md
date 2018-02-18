@@ -6,6 +6,12 @@ sudo apt isntall gnome-tweak-tool
 - caps lockをCtrlに
 - 入力ソースの切り替えをctrl+spaceに変更
 
+## コマンドライン各種ツール
+
+```
+sudo apt install git vim npm python3-pip 
+```
+
 ## アプリ
 
 - dropbox
