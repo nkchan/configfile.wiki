@@ -11,6 +11,7 @@ sudo apt isntall gnome-tweak-tool
 - dropbox
 - googledirve
 - GitKraken
+### .deb
 - slack
 - VirtualBox
 - Discord
