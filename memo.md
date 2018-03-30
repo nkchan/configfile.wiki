@@ -56,6 +56,11 @@ user-configに
 
 ````
 
+```
+   dotspacemacs-default-font '("RictyDiminished"
+                               :size 20
+                               :weight normal
+                               :width normal
+                               :powerline-scale 1.1)
 
-
-``
+```
