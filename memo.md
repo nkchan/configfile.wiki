@@ -34,3 +34,28 @@ user-configに
 ```
 
 を設定
+
+
+```     
+     javascript
+     html
+     python
+     markdown
+     ruby
+     helm
+     auto-completion
+     emacs-lisp
+     git
+     markdown
+     spell-checking
+     syntax-checking
+     version-control
+     yaml
+     latex
+
+
+````
+
+
+
+``
