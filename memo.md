@@ -51,9 +51,6 @@ user-configに
      syntax-checking
      version-control
      yaml
-     latex
-
-
 ````
 
 ```
