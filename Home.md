@@ -11,3 +11,6 @@
 
 ## spacemacsについて
 [[memo]]
+
+## CenstOS セットアップ
+[[設定一覧]]
