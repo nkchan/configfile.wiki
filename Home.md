@@ -12,5 +12,7 @@
 ## spacemacsについて
 [[memo]]
 
+[[Ubuntu編]]
+
 ## CenstOS セットアップ
 [[設定一覧]]
