@@ -45,7 +45,7 @@ user-configに
      auto-completion
      emacs-lisp
      git
-     markdown
+     pdf-tools
      spell-checking
      syntax-checking
      version-control
