@@ -1,4 +1,4 @@
-コピペ
+## コピペ
 user-configに
 
 ```
@@ -58,5 +58,37 @@ user-configに
                                :weight normal
                                :width normal
                                :powerline-scale 1.1)
+
+```
+
+## 日本語設定
+
+```
+apt install emacs-mozc-bin
+```
+
+```
+   dotspacemacs-additional-packages
+   '(
+     mozc
+     mozc-im
+     mozc-popup
+     )
+```
+
+```
+(defun dotspacemacs/user-config ()
+  "Configuration function for user code..."
+
+  ;; mozc
+  (when (require 'mozc nil t)
+    (setq default-input-method "japanese-mozc")
+    (global-set-key (kbd "s-j") 'toggle-input-method) ;; [⌘ + j]
+    (defvar mozc-candidate-style) ;; avoid compile error
+    (if (require 'mozc-popup nil t)
+        (setq mozc-candidate-style 'popup)
+      (setq mozc-candidate-style 'echo-area)))
+
+  )
 
 ```
