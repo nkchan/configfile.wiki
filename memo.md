@@ -34,6 +34,7 @@ user-configに
 
 を設定
 
+## 各種言語
 
 ```     
      javascript
@@ -51,6 +52,9 @@ user-configに
      version-control
      yaml
 ````
+### 注意点
+jsは `npm install -g tern` しましょう
+
 
 ```
    dotspacemacs-default-font '("RictyDiminished"
