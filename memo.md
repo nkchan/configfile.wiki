@@ -56,6 +56,7 @@ user-configに
 jsは `npm install -g tern` しましょう
 
 
+## 文字
 ```
    dotspacemacs-default-font '("RictyDiminished"
                                :size 20
