@@ -2,10 +2,9 @@
 大学で入れましょう
 
 ## ウイルス対策
-Norton先生がいい感じに余ってる
-
-## 容量は最小限に
-40GiBとかかな
+Norton先生がいい感じ
 
 
-基本機能はOfiiceのみ！
+## spacemacs
+## texlive 
+## typora
