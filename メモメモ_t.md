@@ -6,7 +6,7 @@
 ```
 \begin{figure}[hbtp]
  \centering
- \includegraphics[clip,width=7.0cm]{hoge.eps}
+ \includegraphics[clip,width=7.0cm]{fig/hoge.eps}
  \caption{fuga \label{label}}
 \end{figure}
 ```
@@ -16,7 +16,7 @@
 \caption{hoge}
 \label{fuga}
 \center
-\includegraphics[width=0.5\linewidth]{fig2.eps}
+\includegraphics[width=0.5\linewidth]{fig/fig2.eps}
 \end{table}
 ```
 
@@ -29,13 +29,13 @@ minipage
 \centering
 \begin{minipage}{0.45\columnwidth}
 \centering
-\includegraphics[width=\columnwidth]{img/1-2-1-N=3.png}
+\includegraphics[width=\columnwidth]{fig/1-2-1-N=3.png}
 \caption{N=3のヒストグラム}
 \label{fig:hidari}
 \end{minipage}
 \begin{minipage}{0.45\columnwidth}
 \centering
-\includegraphics[width=\columnwidth]{img/1-2-1N=30.png}
+\includegraphics[width=\columnwidth]{fig/1-2-1N=30.png}
 \caption{N=30のヒストグラム}
 \label{fig:migi}
 \end{minipage}
